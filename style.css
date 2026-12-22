@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+    #mainheading {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    height: 60px;
+    background-color: beige;
+    padding-top: 20px;
+}
+#inputContainer {
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+#todoInput{
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #d9d9ba;
+    color: #828137;
+    border: none;
+    border-radius: 5px;
+    
+}
+#AddTodoButton {
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #828137;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#TodoList {
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
